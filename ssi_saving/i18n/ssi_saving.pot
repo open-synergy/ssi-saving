@@ -503,6 +503,14 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_saving
+#: model:ir.model.fields,help:ssi_saving.field_saving_account__note
+#: model:ir.model.fields,help:ssi_saving.field_saving_interest_computation__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_saving
 #: model:ir.model.fields,field_description:ssi_saving.field_saving_account__id
 #: model:ir.model.fields,field_description:ssi_saving.field_saving_account_balance__id
 #: model:ir.model.fields,field_description:ssi_saving.field_saving_interest_computation__id
@@ -812,6 +820,17 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ssi_saving.saving_account_view_search
 #: model_terms:ir.ui.view,arch_db:ssi_saving.saving_interest_computation_view_search
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_saving
+#: model:ir.model.fields,help:ssi_saving.field_saving_account__company_partner_id
+#: model:ir.model.fields,help:ssi_saving.field_saving_interest_computation__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_saving
@@ -1139,4 +1158,15 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_saving.field_saving_interest_computation__website_message_ids
 #: model:ir.model.fields,help:ssi_saving.field_saving_type__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_saving
+#: model:ir.model.fields,help:ssi_saving.field_saving_account__state
+#: model:ir.model.fields,help:ssi_saving.field_saving_interest_computation__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
